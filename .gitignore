@@ -1,0 +1,18 @@
+# Spark temporary files and warehouses
+derby.log
+metastore_db/
+spark-warehouse/
+checkpoint/
+.spark-stg/
+
+# Python/Java temporary files
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.class
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
